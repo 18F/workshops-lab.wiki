@@ -2,12 +2,12 @@ Welcome to the workshops-lab wiki!
 
 Projects:
 
-[ ] Idea
-[ ] Goals
-[ ] Timeframe
-[ ] Meetings
-[ ] Team
-[ ] Budget
+[] Idea
+[] Goals
+[] Timeframe
+[] Meetings
+[] Team
+[] Budget
 
 **External Resources:**
 * [Gamestorming] (https://docs.google.com/document/d/1BQb3AWDar2sUda-Rf1E2HDJJj1oMbxrg-BBEsnnYnuM/edit)
