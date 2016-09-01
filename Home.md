@@ -1,7 +1,9 @@
 Welcome to the workshops-lab wiki!
 
-Projects:
+**Workshop Agenda Planning:**
+| Agenda Item | Goal | Method | Question/prompts | Timing | Material | Facilitator |
 
+**Projects:**
 - [ ] Idea
 - [ ] Goals
 - [ ] Timeframe
