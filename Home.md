@@ -4,14 +4,6 @@ Welcome to the workshops-lab wiki!
 
 | Agenda Item | Goal | Method | Question/prompts | Timing | Material | Facilitator |
 
-**Projects:**
-- [ ] Idea
-- [ ] Goals
-- [ ] Timeframe
-- [ ] Meetings
-- [ ] Team
-- [ ] Budget
-
 **External Resources:**
 * [Gamestorming] (https://docs.google.com/document/d/1BQb3AWDar2sUda-Rf1E2HDJJj1oMbxrg-BBEsnnYnuM/edit)
 
@@ -20,3 +12,6 @@ Welcome to the workshops-lab wiki!
 * [Liberating Structures] (http://www.liberatingstructures.com/ls/)
 
 * [Project of How] (http://projectofhow.com/methods/)
+
+**Workshop Agenda Planning:**
+* Benefit vs. Effort Axis
