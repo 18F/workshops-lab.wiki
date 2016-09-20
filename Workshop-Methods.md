@@ -1,29 +1,29 @@
 **Benefit vs. Effort Axis**
 
-Example 1
+****Example 1****
 ![](https://github.com/18F/workshops-lab/blob/master/benefits_v_effort_axis.png)
 
-Project: Internal
+****Project:**** Internal
 
-Contributors: Jesse T.
+****Contributors:**** Jesse T.
 
-Context: Prioritizing in workshop setting
+****Context:**** Prioritizing in workshop setting
 
-Example 2
+****Example 2****
 ![](https://github.com/18F/workshops-lab/blob/master/value_v_effort.png)
 
-Project: Internal
+****Project:**** Internal
 
-Contributors: Product Managers, Strategy Team
+****Contributors:**** Product Managers, Strategy Team
 
-Context: Deciding on value for clients
+****Context:**** Deciding on value for clients
 
-Example 3
+****Example 3****
 ![](https://github.com/18F/workshops-lab/blob/master/LabOPM_Priority_Setting_1.jpg)
 ![](https://github.com/18F/workshops-lab/blob/master/LabOPM_Priority_Setting_2.jpg)
 
-Project: External
+****Project:**** External
 
-Contributors: LabOPM
+****Contributors:**** LabOPM
 
-Context: From LabOPM presentation on Human-Centered Design
+****Context:**** From LabOPM presentation on Human-Centered Design
